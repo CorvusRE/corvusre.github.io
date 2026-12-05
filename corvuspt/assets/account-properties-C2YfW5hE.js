@@ -1,0 +1,1 @@
+import{n as e}from"./supabase-Dc7bMB9z.js";async function t(){return((await r())?.properties??[]).flatMap(e=>e.address?.trim()||[])}async function n(){return(await r())?.info?.mailing_address?.trim()||null}async function r(){let{data:t,error:n}=await e.rpc(`account_info_get`);if(n)throw n;return t}export{t as n,n as t};

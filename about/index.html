@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About CorvusRE — Corvus Real Estate</title>
+  <meta name="description" content="What CorvusRE (Corvus Real Estate) does: CorvusPT for Texas property tax, CorvusD&amp;P for design and permits, and CorvusBSL, CorvusCO and CorvusRF coming soon." />
+  <link rel="canonical" href="https://corvusre.com/about/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CorvusRE" />
+  <meta property="og:url" content="https://corvusre.com/about/" />
+  <meta property="og:title" content="About CorvusRE" />
+  <meta property="og:description" content="What CorvusRE (Corvus Real Estate) does: CorvusPT for Texas property tax, CorvusD&amp;P for design and permits, and CorvusBSL, CorvusCO and CorvusRF coming soon." />
+  <meta name="twitter:card" content="summary" />
+  <!-- Clickjacking guard: never render inside another site's frame. -->
+  <script>
+    if (location.hostname === "corvusre.com" && window.top !== window.self) {
+      document.documentElement.style.visibility = "hidden";
+      try { window.top.location.replace(location.href); } catch (e) {}
+    }
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/hub.css?v=aa13dd9b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <style>
+    body { display: flex; flex-direction: column; min-height: 100dvh; }
+    main { flex: 1; padding: 2.5rem 1.25rem 3.5rem; line-height: 1.6; }
+    @media (min-width: 768px) { main { padding-inline: 2rem; } }
+    h1 { margin: 0; font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.2; letter-spacing: -0.02em; }
+    .lead { max-width: 46rem; margin: 0.75rem 0 0; font-size: 1.125rem; }
+    h2 { margin: 2.5rem 0 1rem; font-size: 1.375rem; }
+    .apps { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+    .app { display: flex; flex-direction: column; padding: 1.5rem; background: var(--card); border: 1px solid var(--border); border-top: 4px solid var(--c); border-radius: 0.75rem; }
+    .app h3 { margin: 0; font-size: 1.5rem; letter-spacing: -0.02em; }
+    .app h3 span { color: color-mix(in oklab, var(--c) var(--c-mix, 100%), white); }
+    .app p { margin: 0.75rem 0 0; }
+    .app .what { margin: 0; font-weight: 600; color: var(--muted-foreground); }
+    .app dl { display: grid; gap: 0.75rem; margin: 1.25rem 0; }
+    .app dt { font-weight: 600; }
+    .app dd { margin: 0; color: var(--muted-foreground); }
+    .open { margin-top: auto; align-self: start; padding: 0.625rem 1.25rem; border-radius: 0.625rem; background: var(--c); color: #fff; font-weight: 600; text-decoration: none; }
+    .open:hover { text-decoration: underline; }
+    .contact { margin: 2.5rem 0 0; }
+    .contact a, footer a { color: inherit; }
+    footer { padding: 0.5rem 1.25rem; font-size: 0.8125rem; text-align: center; }
+    @media (prefers-color-scheme: dark) { :root { --c-mix: 55%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container-page bar">
+      <a href="/" class="brand">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 20c3-6 5-9 8-9s5 3 8 9" stroke-linecap="round" />
+            <circle cx="16" cy="7" r="2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="wordmark">CorvusRE</span>
+      </a>
+      <span class="header-actions"><a href="/" class="btn-outline">All doors</a></span>
+    </div>
+  </header>
+
+  <main>
+    <h1>About CorvusRE</h1>
+    <p class="lead">CorvusRE, short for Corvus Real Estate, brings the work of owning property into one place. Each application looks after one part of it, and one sign-in works for them all.</p>
+
+    <section aria-labelledby="ready">
+      <h2 id="ready">Ready to use</h2>
+      <div class="apps">
+        <article class="app" style="--c: #047857">
+          <h3>Corvus<span>PT</span></h3>
+          <p class="what">Property tax management</p>
+          <p>CorvusPT helps Texas property owners pay no more property tax than they should. It serves all 254 Texas counties.</p>
+          <dl>
+            <div><dt>Free property review</dt><dd>Type an address or upload your appraisal notice, and AI checks whether your county's value looks too high.</dd></div>
+            <div><dt>Protests</dt><dd>AI prepares the evidence. File the protest yourself with our guidance, or have our team do it for you.</dd></div>
+            <div><dt>Business personal property</dt><dd>Track your accounts and prepare each year's rendition.</dd></div>
+            <div><dt>Tax payments</dt><dd>See what's due, when, and what's already paid, for every property you own.</dd></div>
+            <div><dt>One dashboard</dt><dd>Deadlines, documents, refunds and savings together, with reminders before each deadline.</dd></div>
+          </dl>
+          <a class="open" href="/corvuspt/">Open CorvusPT</a>
+        </article>
+        <article class="app" style="--c: #b45309">
+          <h3>Corvus<span>D&amp;P</span></h3>
+          <p class="what">Design, plan and permit</p>
+          <p>CorvusD&amp;P takes a building project from its address to approval. Give it a site and what you want to build.</p>
+          <dl>
+            <div><dt>Permit roadmap</dt><dd>The permits you need, who reviews them, what must come first, and the fees and time to expect.</dd></div>
+            <div><dt>Design brief</dt><dd>Scope, a room-by-room space plan, a timeline and design fees.</dd></div>
+            <div><dt>Local rules</dt><dd>Zoning and requirements for your city or county, in plain language.</dd></div>
+            <div><dt>Approval tracking</dt><dd>Submissions, review comments and approvals in one place.</dd></div>
+          </dl>
+          <a class="open" href="/corvusdp/">Open CorvusD&amp;P</a>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="soon">
+      <h2 id="soon">Coming soon</h2>
+      <div class="apps">
+        <article class="app" style="--c: #7c3aed">
+          <h3>Corvus<span>BSL</span></h3>
+          <p class="what">Buy, sell and lease</p>
+          <p>Commercial property deals, with every listing, offer and lease in one place.</p>
+          <dl>
+            <div><dt>Property search</dt><dd>Listings matched to what you want, with tax, zoning and flood details.</dd></div>
+            <div><dt>Valuation</dt><dd>A value range and comparable sales for any property.</dd></div>
+            <div><dt>Deal room</dt><dd>Offers, documents and checks for each deal.</dd></div>
+            <div><dt>Lease management</dt><dd>Rents, renewals and reminders.</dd></div>
+          </dl>
+        </article>
+        <article class="app" style="--c: #be185d">
+          <h3>Corvus<span>CO</span></h3>
+          <p class="what">Construct, operate and manage</p>
+          <p>Building work from approved plans to final inspection.</p>
+          <dl>
+            <div><dt>Schedules</dt><dd>Each phase, and any delay the day it happens.</dd></div>
+            <div><dt>Budgets</dt><dd>Estimates against what's really spent.</dd></div>
+            <div><dt>Contractors</dt><dd>Invite bids, compare them and award the work.</dd></div>
+            <div><dt>Inspections</dt><dd>City inspections and what's left to fix.</dd></div>
+          </dl>
+        </article>
+        <article class="app" style="--c: #0369a1">
+          <h3>Corvus<span>RF</span></h3>
+          <p class="what">Real estate finance</p>
+          <p>Understand a deal and its financing before you talk to a lender.</p>
+          <dl>
+            <div><dt>Deal analysis</dt><dd>Returns and loan measures from the property's own numbers.</dd></div>
+            <div><dt>Loan comparison</dt><dd>Rates and terms side by side.</dd></div>
+            <div><dt>Lender matching</dt><dd>Lenders that suit your property, size and timing.</dd></div>
+            <div><dt>Loan package</dt><dd>The documents a lender asks for, put together.</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <p class="contact">Questions? Email <a href="mailto:info@corvusre.com">info@corvusre.com</a> or find us on <a href="https://www.linkedin.com/company/corvusre/" rel="noopener">LinkedIn</a>.</p>
+  </main>
+
+  <footer>&copy; <span id="year"></span> CorvusRE. &nbsp;&middot;&nbsp; <a href="/careers/">Careers</a></footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
