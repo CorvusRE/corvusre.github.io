@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{t}from"./react-BlIEEezU.js";import{D as n}from"./documents-CRJgujmC.js";var r=e(t(),1);function i(){let[e,t]=(0,r.useState)(0);return(0,r.useEffect)(()=>n(()=>t(e=>e+1)),[]),e}export{i as t};
