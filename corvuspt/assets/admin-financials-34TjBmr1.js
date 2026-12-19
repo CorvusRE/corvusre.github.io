@@ -1,0 +1,1 @@
+import{t as e}from"./edge-functions-6ggQB2WK.js";async function t(){return e(`admin-financials`,{})}function n(e){return(e/100).toLocaleString(`en-US`,{style:`currency`,currency:`USD`,maximumFractionDigits:0})}export{t as n,n as t};

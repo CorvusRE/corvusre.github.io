@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://corvusre.com/sitemap.xml
+Sitemap: https://corvusre.com/careers/sitemap.xml
+Sitemap: https://corvusre.com/corvuspt/counties-sitemap.xml
