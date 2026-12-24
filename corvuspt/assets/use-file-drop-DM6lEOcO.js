@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{t}from"./react-BlIEEezU.js";var n=e(t(),1);function r(e,t){let[r,i]=(0,n.useState)(!1);return{isDragging:r,dropHandlers:{onDragOver:e=>{t||(e.preventDefault(),i(!0))},onDragLeave:e=>{e.preventDefault(),i(!1)},onDrop:n=>{if(n.preventDefault(),i(!1),t)return;let r=n.dataTransfer.files?.[0];r&&e(r)}}}}export{r as t};
