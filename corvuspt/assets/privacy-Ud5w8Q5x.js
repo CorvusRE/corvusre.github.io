@@ -1,0 +1,1 @@
+import{t as e}from"./LegalDocument-DAvslZK-.js";import{o as t,s as n}from"./legal-a_TArPvv.js";import{t as r}from"./jsx-runtime-BB9-612F.js";var i=r();function a(){return(0,i.jsx)(e,{title:`Privacy Policy`,version:n,updated:n,intro:`This Policy explains what information CorvusPT collects, how it is used, and how it is shared.`,sections:t})}export{a as component};

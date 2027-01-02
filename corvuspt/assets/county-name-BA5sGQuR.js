@@ -1,0 +1,1 @@
+function e(e){return e&&e.replace(/\b(central\s+)?appraisal\s+district\b/i,``).replace(/\s+cad\s*$/i,``).replace(/\bcounty\b/i,``).trim().toLowerCase()||null}export{e as t};

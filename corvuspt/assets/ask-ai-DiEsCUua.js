@@ -1,0 +1,1 @@
+var e=`corvuspt:ask-ai`;function t(t){window.dispatchEvent(new CustomEvent(e,{detail:t}))}export{t as n,e as t};

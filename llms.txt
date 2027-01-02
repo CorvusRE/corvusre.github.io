@@ -1,0 +1,38 @@
+# CorvusRE
+
+> CorvusRE (Corvus Real Estate) brings the work of owning property in Texas into one place. CorvusPT, its property tax product, helps Texas property owners, commercial owners above all, protest their property tax values with AI-prepared evidence, with nothing to pay upfront.
+
+## CorvusPT: property tax protests
+
+- Covers all 254 Texas counties.
+- Free property review: type an address or upload an appraisal notice. No card and no agreement needed. It gives a property health score, a recommended protest strategy and a comparable sales analysis.
+- Ten AI modules: property health score, protest strategy, comparable sales and market analysis, land condition, improvement condition, zoning and classification review, cost and income approaches, evidence builder, estimated tax savings, and an executive protest report.
+- One dashboard: deadlines, county notices, documents, hearing dates, refunds and savings, with reminders before each deadline. Owners see every piece of evidence filed.
+- Also: business personal property renditions and tax payment tracking.
+
+## CorvusPT pricing
+
+- Nothing upfront, no subscription, no card needed to start.
+- Owner-Managed: 15% of the first year's tax savings. The owner files and attends the hearing; CorvusPT prepares the evidence and says what to file, where and by when.
+- Corvus-Managed: 30% of the first year's tax savings. CorvusPT is appointed agent (Form 50-162), files the protest and represents the owner at the informal review and the ARB hearing.
+- Early bird: plans started before February 1, 2027 pay 5 points less (10% or 25%).
+- The same rates apply to every property type: offices, retail, industrial, multifamily, daycares, schools and land. There is no separate commercial price.
+- If the value isn't reduced, there is no fee. The fee is charged once per tax year protested; later years' savings from the same reduction are the owner's.
+- The owner approves every settlement; nothing is accepted without their sign-off.
+- Representation covers the property and tax year signed for and doesn't renew automatically. A plan can be ended at any time when no protest is open.
+- Arbitration (Tax Code §41A) and district court appeal (Tax Code §42) eligibility and deadlines are tracked.
+
+## Pages
+
+- [CorvusPT home](https://corvusre.com/corvuspt/): start a free property review
+- [Pricing and FAQ](https://corvusre.com/corvuspt/pricing/): fees and the questions to ask any protest company
+- [How it works](https://corvusre.com/corvuspt/how-it-works/)
+- [Property protest](https://corvusre.com/corvuspt/property-protest/)
+- [Demo video](https://corvusre.com/corvuspt/demo/)
+- [Contact](https://corvusre.com/corvuspt/contact/)
+- [About CorvusRE](https://corvusre.com/about/): all CorvusRE products
+
+## Other CorvusRE products
+
+- [CorvusDP](https://corvusre.com/corvusdp/): design, plan and permit; permit roadmaps, design briefs, local rules and approval tracking.
+- [CorvusBSL](https://corvusre.com/corvusbsl/): buy, sell and lease Texas commercial property and land directly between buyers and owners.

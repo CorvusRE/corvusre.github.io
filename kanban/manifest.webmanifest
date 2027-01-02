@@ -1,0 +1,21 @@
+{
+  "name": "Corvus Kanban",
+  "short_name": "Kanban",
+  "description": "CorvusRE's task board",
+  "id": "/kanban/",
+  "start_url": "/kanban/",
+  "scope": "/kanban/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5b4bd6",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "My Work", "url": "/kanban/?view=mine" },
+    { "name": "Timesheets", "url": "/kanban/?page=timesheets" }
+  ]
+}
